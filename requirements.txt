@@ -1,0 +1,25 @@
+# Richmond News Aggregator - Dependencies
+
+# Web Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# API Communication
+python-dotenv>=1.0.0
+
+# Video Processing
+moviepy>=1.0.3
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Audio Processing (required by moviepy)
+decorator>=4.4.2
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Optional: For better TTS
+# elevenlabs>=0.2.0  # Uncomment if you want to use the official SDK
+
+# Development/Testing
+pytest>=7.4.0
